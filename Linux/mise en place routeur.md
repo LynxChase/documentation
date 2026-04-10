@@ -60,6 +60,8 @@ cat /etc/apt/sources.list
 
 
 ```bash
-# configuration ip 
+# configuration des adresses ip 
  nano  /etc/network/interfaces"
 ```
+
+
