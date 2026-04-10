@@ -21,17 +21,15 @@ ls -l
 
 ## Mise en place
 
-### Etape 1 
+### Etape 1 prerequis 
 
-Pour la première étape il faut pour matériel un PC avec deux carte réseaux , une iso de debian , j'utilise une clé USB formater avec ventoy pour pouvoir intaller debian sans interface graphique ,Attention il faut desactiver le secure boot pour pouvoir acceder à ventoy .
+Pour la première étape il faut pour matériel un PC avec deux carte réseaux , une iso de debian ou une machine pour virtualiser.
 
-### Etape 2 
+### Etape 2 Installation de débian
 
-Je commence l'installation de l'iso debian pour faire un routeur sur qemu kvm .
+Je commence l'installation de l'iso debian avec le logiciel de virtualisation qemu kvm .
 
 ![commentaire](VM.png)
-
-J'importe l'iso depuis la clé ventoy .
 
 ![commentaire](VM1.png)
 
@@ -39,9 +37,63 @@ J'importe l'iso depuis la clé ventoy .
 
 ![commentaire](VM3.png)
 
-j'ai ajouter un disque et une carte réseau pour mon routeur
-
 ![commentaire](VM4.png)
+
+j'ai ajouter une carte réseau pour q'une carte s'occupe de réseau Wan et l'autre du réseau Lan
+
+![commentaire](VM5.png)
+
+![commentaire](VM5,5.png)
+
+![commentaire](VM6.png)
+
+![commentaire](VM7.png)
+
+![commentaire](VM8.png)
+
+![commentaire](VM9.png)
+
+![commentaire](VM10.png)
+
+![commentaire](VM11.png)
+
+![commentaire](VM12.png)
+
+![commentaire](VM13.png)
+
+![commentaire](VM14.png)
+
+![commentaire](VM15.png)
+
+![commentaire](VM16.png)
+
+![commentaire](VM17.png)
+
+![commentaire](VM18.png)
+
+![commentaire](VM19.png)
+
+![commentaire](VM20.png)
+
+![commentaire](VM21.png)
+
+![commentaire](VM22.png)
+
+![commentaire](VM23.png)
+
+![commentaire](VM24.png)
+
+![commentaire](VM25.png)
+
+![commentaire](VM26.png)
+
+![commentaire](VM27.png)
+
+![commentaire](VM28.png)
+
+![commentaire](VM30.png)
+
+il faut appliquer les changement du disque
 
 ```bash
 # repertoire des sources
