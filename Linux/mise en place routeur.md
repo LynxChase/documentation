@@ -77,6 +77,8 @@ j'ai ajouter une carte réseau pour q'une carte s'occupe de réseau Wan et l'aut
 
 ![commentaire](VM21.png)
 
+il faut appliquer les changement du disque
+
 ![commentaire](VM22.png)
 
 ![commentaire](VM23.png)
@@ -93,7 +95,14 @@ j'ai ajouter une carte réseau pour q'une carte s'occupe de réseau Wan et l'aut
 
 ![commentaire](VM30.png)
 
-il faut appliquer les changement du disque
+
+### Etape 3 configuration du DHCP
+
+pour tester le dhcp il faut configurer une autre machine debian , je ne vous montre pas l'intallation , c'est une machine débian graphique qui servira de client .
+
+![commentaire](VM31.png)
+
+J'ai finis l'instalation du client debian le router est réseau nat et le client aussi 
 
 ```bash
 # repertoire des sources
