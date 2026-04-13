@@ -132,6 +132,20 @@ je vais sur le routeur je met une carte en réseau private et une carte en rése
 
 ![commentaire](VM35.png)
 
+```bash
+# installer dnsmasq
+ sudo apt dnsmasq
+```
+
+```bash
+# activer dnsmasq
+ sudo systemstl enable dnsmasq
+```
+
+```bash
+# savoir si dnsmasq est actif
+ sudo systemstl status dnsmasq
+```
 
 ```bash
 # configuration des adresses ip 
