@@ -106,8 +106,13 @@ J'ai finis l'instalation du client debian le router est réseau nat et le client
 
 ```bash
 # repertoire des sources
-cat /etc/apt/sources.list
+nano /etc/apt/sources.list
 ```
+
+je vais dans le répertoire source car il recherhe les mises à jour dans le dossier , je dois retirer l'iso sinon les mises sont impossible à réaliser car il recherche dans l'iso en premier , je met un # devant pour le mettre en commentaire .
+
+![commentaire](VM32.png)
+
 
 ```bash
 # recevoir les mises à jour 
@@ -118,6 +123,14 @@ cat /etc/apt/sources.list
 # installer les mises à jour 
  sudo apt upgrade
 ```
+
+![commentaire](VM33.png)
+
+je vais sur le routeur je met une carte en réseau private et une carte en réseau nat
+
+![commentaire](VM34.png)
+
+![commentaire](VM35.png)
 
 
 ```bash
