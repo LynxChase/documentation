@@ -132,6 +132,23 @@ je vais sur le routeur je met une carte en réseau private et une carte en rése
 
 ![commentaire](VM35.png)
 
+pour renommer une carte réseau carte réseau il faut créer un fichier /etc/systemd/network/10-persistent-net_lan.link :
+```bash
+[Match]
+MACAddress=52:54:00:da:F1:73
+
+[Link]
+Name=lan
+```
+
+```bash
+# installer dnsmasq
+ sudo apt dnsmasq
+```
+
+
+
+
 ```bash
 # installer dnsmasq
  sudo apt dnsmasq
@@ -145,6 +162,11 @@ je vais sur le routeur je met une carte en réseau private et une carte en rése
 ```bash
 # savoir si dnsmasq est actif
  sudo systemstl status dnsmasq
+```
+
+```bash
+#deplacer le fiche de configuration
+mv /etc/dnsmasq.conf  /etc/dnsmasq.conf.ori
 ```
 
 ```bash
