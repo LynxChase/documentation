@@ -132,7 +132,7 @@ je vais sur le routeur je met une carte en réseau private et une carte en rése
 
 ![commentaire](VM35.png)
 
-pour renommer une carte réseau carte réseau il faut créer un fichier /etc/systemd/network/10-persistent-net_lan.link :
+pour renommer une carte réseau carte réseau il faut créer un fichier dans /etc/systemd/network/10-persistent-net_lan.link :
 ```bash
 [Match]
 MACAddress=52:54:00:da:F1:73
