@@ -174,4 +174,14 @@ mv /etc/dnsmasq.conf  /etc/dnsmasq.conf.ori
  nano  /etc/network/interfaces"
 ```
 
+voici l'interface paramètrer 
 
+![commentaire](VM36.png)
+
+### Etape 4 Le serveur DNS
+
+
+```bash
+#indiquer l'addresse du serveur dns
+nano  /etc/dnsmasq-dns.conf 
+```
