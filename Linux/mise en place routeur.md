@@ -182,6 +182,22 @@ voici l'interface paramètrer
 
 
 ```bash
+#indiquer le status de l'ip forward
+sysctl net.ipv4.ip_forward
+```
+
+```bash
+#l'ip forward actif
+sysctl net.ipv4.ip_forward=1
+```
+
+```bash
+#l'ip forward inactivf
+sysctl net.ipv4.ip_forward=1
+```
+
+
+```bash
 #indiquer l'addresse du serveur dns
 nano  /etc/dnsmasq-dns.conf 
 ```
