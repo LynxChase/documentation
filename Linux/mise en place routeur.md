@@ -174,6 +174,15 @@ mv /etc/dnsmasq.conf  /etc/dnsmasq.conf.ori
 ```
 
 ```bash
+#Configuration du dgvp
+nano /etc/dnsmasq.conf  
+```
+
+![commentaire](VM40.png)
+
+
+
+```bash
 # configuration des adresses ip 
  nano  /etc/network/interfaces"
 ```
