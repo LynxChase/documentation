@@ -147,6 +147,10 @@ Name=lan
 ```
 
 
+```bash
+# installer mc
+ sudo apt install mc
+```
 
 
 ```bash
@@ -180,24 +184,62 @@ voici l'interface paramètrer
 
 ### Etape 4 Le serveur DNS
 
+```bash
+# indiquer le serveur dns
+nano /etc/resolv.conf
+```
+
+![commentaire](VM38.png)
+
 
 ```bash
-#indiquer le status de l'ip forward
+# indiquer le status de l'ip forward
 sysctl net.ipv4.ip_forward
 ```
 
 ```bash
-#l'ip forward actif
+# l'ip forward actif
 sysctl net.ipv4.ip_forward=1
 ```
 
 ```bash
-#l'ip forward inactivf
-sysctl net.ipv4.ip_forward=1
+# l'ip forward inactivf
+sysctl net.ipv4.ip_forward=0
 ```
 
 
 ```bash
-#indiquer l'addresse du serveur dns
+# indiquer l'addresse du serveur dns
 nano  /etc/dnsmasq-dns.conf 
 ```
+
+
+![commentaire](VM37.png)
+
+
+
+```bash
+# Installer ufw (set pour régler le firewall)
+sudo apt install ufw
+```
+ 
+ ```bash
+# activer ufw 
+sudo ufw enable
+```
+
+ ```bash
+# désactiver ufw 
+sudo ufw enable
+```
+
+ ```bash
+#connaitre les régles active sur ufw 
+sudo   ufw status verbose
+```
+
+ ```bash
+#autorise le dns sur firewall 
+sudo   ufw allow 53/tcp
+```
+
