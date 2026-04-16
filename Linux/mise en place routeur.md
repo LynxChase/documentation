@@ -194,7 +194,7 @@ nano /etc/resolv.conf
 
 ```bash
 # indiquer le status de l'ip forward
-sysctl net.ipv4.ip_forward
+cat /proc/sys/net/ipv4/ip_forward
 ```
 
 ```bash
@@ -234,6 +234,16 @@ sudo ufw enable
 ```
 
  ```bash
+# regles ufw 
+nano /etc/ufw/before.rules
+```
+
+
+![commentaire](VM39.png)
+
+
+
+```bash
 #connaitre les régles active sur ufw 
 sudo   ufw status verbose
 ```
@@ -243,3 +253,7 @@ sudo   ufw status verbose
 sudo   ufw allow 53/tcp
 ```
 
+```bash
+#autorise l'accés internet sur firewall 
+sudo   ufw default allow outgoing
+```
